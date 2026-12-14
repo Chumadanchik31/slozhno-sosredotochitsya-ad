@@ -1,1 +1,1 @@
-https://github.com/Manya-Mari/slozhno-sosredotochitsya-ad.git
+https://github.com/Chumadanchik31/slozhno-sosredotochitsya-ad.git
